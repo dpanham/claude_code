@@ -1,0 +1,17 @@
+auth_state.json
+.env
+__pycache__/
+.pytest_cache/
+data/*.csv
+data/*.html
+data/*.png
+data/*.json
+logs/*.log
+.DS_Store
+.venv/
+venv/
+*.pyc
+*.pyo
+dist/
+build/
+*.egg-info/
